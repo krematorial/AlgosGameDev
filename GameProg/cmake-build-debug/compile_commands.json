@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/choocha/CLionProjects/GameProg/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~2.1\\bin\\mingw\\bin\\C__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\GameProg.dir\\main.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\GameProg.dir\\main.cpp.obj -c C:\\Users\\choocha\\CLionProjects\\GameProg\\main.cpp",
+  "file": "C:/Users/choocha/CLionProjects/GameProg/main.cpp",
+  "output": "C:/Users/choocha/CLionProjects/GameProg/cmake-build-debug/CMakeFiles/GameProg.dir/main.cpp.obj"
+}
+]
