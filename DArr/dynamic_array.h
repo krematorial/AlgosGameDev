@@ -12,7 +12,7 @@ template <typename T>
 class Array final {
     template<bool IsConst>
     class BasicIterator {
-        using Owner = typename std::conditional<IsConst, const Array, Array>::type; //???? Это итератор, надо понять нормально ли его так писать
+        using Owner = typename std::conditional<IsConst, const Array, Array>::type; 
 
     public:
         const T& get() const {
